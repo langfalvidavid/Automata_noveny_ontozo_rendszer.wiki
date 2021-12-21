@@ -1,1 +1,1 @@
-![áramköri rajz](https://github.com/langfalvidavid/Automata_noveny_ontozo_rendszer/blob/képek/áramköri-rajz.png)
+![áramköri rajz](https://github.com/langfalvidavid/Automata_noveny_ontozo_rendszer/blob/képek/áramköri rajz.png)
