@@ -1,1 +1,1 @@
-![kesz kep](https://github.com/langfalvidavid/Automata_noveny_ontozo_rendszer/blob/képek/kesz_projekt.jpg)
+![kész kép](https://github.com/langfalvidavid/Automata_noveny_ontozo_rendszer/blob/képek/kesz_projekt.jpg)
